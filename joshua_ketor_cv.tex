@@ -1,0 +1,135 @@
+%%%%
+% Personal Resume
+% Based on "ATS Friendly Technical Resume" by Burhan KW
+% Source: https://github.com/zwayth/resume
+% Licensed under CC BY 4.0:
+% https://creativecommons.org/licenses/by/4.0/
+%
+% Modified by Joshua Wornyuie Ketor on 2026-12-26.
+%%%%
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{iftex}
+\ifpdftex
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+% Font options
+\usepackage[scaled=0.95]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+\pagestyle{empty}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{\Large\bfseries\scshape\raggedright}{}{0em}{}[\titlerule]
+
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+\newcommand{\resumeSubheading}[4]{
+\vspace{-1pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{#3} & \textit{#4} \\
+  \end{tabular*}\vspace{-7pt}
+}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingList}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\begin{document}
+
+\begin{center}
+  \textbf{\Huge Joshua Wornyuie Ketor} \\
+  \vspace{2pt}
+  \large \textbf{Computer Engineer $|$ Embedded Systems, Instrumentation \& IT Operations} \\
+  \vspace{2pt}
+  \small Tema, Ghana $|$
+  +233 243 593 542 $|$ \href{mailto:joshuaketor@proton.me}{joshuaketor@proton.me} $|$
+  \href{https://www.linkedin.com/in/joshua-w-ketor}{linkedin.com/in/joshua-w-ketor} $|$
+  \href{https://github.com/joshua-ketor}{github.com/joshua-ketor}
+\end{center}
+
+\section*{Summary}
+Recent BSc Computer Science and Engineering graduate from UMaT, with foundations in electronics, computer systems, programming, embedded systems and robotics. Applied knowledge through practical hardware and IoT projects, demonstrating problem-solving, adaptability and the ability to contribute to multidisciplinary engineering teams.
+
+\section{Technical Skills}
+\resumeSubHeadingList
+  \resumeItem{\textbf{Hardware and Instrumentation}: Hardware Assembly, PCB Soldering, Sensor Integration, Microcontroller (ESP32), Circuit Prototyping}
+  \resumeItem{\textbf{Programming and Software}: Python, C++, HTML, CSS, JavaScript, Bash scripting, Linux CLI, Git}
+  \resumeItem{\textbf{Technical and Operations}: Equipment Logistics, Quality Control, Data Analysis and Performance Metrics, System Troubleshooting}
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingList
+  \resumeSubheading
+      {Development of a Secure End-to-End Encrypted IoT Mesh Network}{Mar 2026 -- Jun 2026}
+      {IoT and Embedded Systems}{C++, ESP32, mbedTLS, painlessmesh}
+      \begin{itemize}[leftmargin=0.25in, topsep=2pt, itemsep=1pt]
+          \resumeItem{Assembled and soldered custom prototype PCBs featuring power management switches, OLED status displays, and environmental sensors}
+          \resumeItem{Engineered a self-healing 5-node IoT mesh network using ESP32 microcontrollers for resilient multi-hop data relay across dynamic field topologies}
+          \resumeItem{Implemented dynamic ECC key exchange and AES-128 payload encryption to ensure data confidentiality across intermediate relay nodes}
+      \end{itemize}
+  \resumeSubheading{Automated System Backup Script}{Jul 2025}
+      {Bash Scripting}{Bash, Linux command line}
+      \begin{itemize}[leftmargin=0.25in, topsep=2pt, itemsep=1pt]
+          \resumeItem{Developed a Bash script to automate backups of the Documents folder with timestamped directories}
+          \resumeItem{Included logging of backup events and automatic deletion of old backups}
+          \resumeItem{Strengthened Linux command line and scripting skills for system administration tasks}
+      \end{itemize}
+\resumeSubHeadingListEnd
+
+\section{Professional Experience}
+\resumeSubHeadingList
+  \resumeSubheading
+      {National Service Personnel - Corporate Printing Department}{Nov 2026 -- Present}
+      {Ghana Ports and Harbours Authority}{Tema, Ghana}
+      \begin{itemize}[leftmargin=0.25in, topsep=2pt, itemsep=1pt]
+          \resumeItem{Manage batch sorting, stacking and palletisation of pre-processed calendar units}
+          \resumeItem{Coordinate the transportation of calendar units to the warehouse for storage and distribution}
+          \resumeItem{Ensure the quality and accuracy of printed materials before distribution}
+      \end{itemize}
+\resumeSubHeadingListEnd
+
+\section{Education}
+\resumeSubHeadingList
+  \resumeSubheading
+      {University of Mines and Technology}{Tarkwa, Ghana}
+      {BSc Computer Science and Engineering}{Jan 2023 -- Nov 2026}
+  \resumeSubheading
+      {Presbyterian Boys' Secondary School}{Legon, Ghana}
+      {West African Senior School Certificate Examination (WASSCE) -- General Science}{Nov 2018 -- Oct 2021}
+\resumeSubHeadingListEnd
+
+\section{Certifications}
+\resumeSubHeadingList
+  \resumeItem{AWS re/Start Graduate, Introduction to AI and LLMs}
+\resumeSubHeadingListEnd
+
+%\section{Languages}
+%\resumeSubHeadingList
+%  \resumeItem{English (Fluent), Akan (Intermediate)}
+%\resumeSubHeadingListEnd
+
+\end{document}
